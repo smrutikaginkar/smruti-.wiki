@@ -18,6 +18,7 @@
 
 
 * IDENTIFY ALL THE FUNCTIONS WHICH ARE DIVERSE IN TEAM
+
 |SI.NO| FUNCTION   |
 |-----|------------|   
 |1| CONTROLLER     |
