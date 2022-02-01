@@ -18,12 +18,19 @@
 
 
 * IDENTIFY ALL THE FUNCTIONS WHICH ARE DIVERSE IN TEAM
-|SI.NO| FUNCTION|
-|-----|---------|
-|1|CONTROLLER |
+|SI.NO| FUNCTION   |
+|-----|------------|   
+|1| CONTROLLER     |
 |2|WIRELESS DEVICE |
 
 
 
 
 DESIGN ONE DIVERSE CONCEPTUAL DESIGN FOR THE NEED STATEMENT ASSIGNED TO YOU 
+
+
+
+
+![WhatsApp Image 2022-02-01 at 8 33 45 PM (1)](https://user-images.githubusercontent.com/97152174/152054812-d6848c3c-1235-4d9a-b556-ddf0e02cf4f4.jpeg)
+  
+
