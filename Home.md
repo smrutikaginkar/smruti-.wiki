@@ -1,3 +1,6 @@
+# Need statement :
+PN toy industry is interested in coming up with there new range of toys with a theme of launch or throw . Company is looking at launching or throwing automatically various items.
+
 *##FUNCTION ADDRESSING THE OBJECTIVES
 | SI.NO | OBJECTIVE |
 |-------|-----------|
