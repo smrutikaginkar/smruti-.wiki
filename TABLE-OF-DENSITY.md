@@ -1,6 +1,5 @@
 |SR.NO|MATERIAL| DENSITY|
-__________________________
-
+|-----|--------|--------|
 |1.| ACRYLIC SHEET  | 1.85g/cm|
 |2.|STEEL           |0.05g/cm|
 |3.|Aluminium       |2.70g\cm|
