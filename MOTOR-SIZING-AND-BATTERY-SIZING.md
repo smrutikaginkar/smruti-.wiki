@@ -1,4 +1,11 @@
 # FIND THE TORQUE NEED BY THE MOTOR TOPULL THE BOX M
+![WhatsApp Image 2022-04-02 at 8 28 13 PM](https://user-images.githubusercontent.com/97152174/161389104-090b35d1-9f8e-410c-8b22-9a24bffae502.jpeg)
+
+
+
+
+
+
 SOLUTION:
 PULLY DIAMETER IS d IS =10 CM
 BOX IS MADE UP OF 
